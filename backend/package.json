@@ -4,10 +4,14 @@
   "version": "1.0.0",
   "description": "JWT Technology",
   "main": "server.js",
-  "type":"module",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node ./src/server.js"
+    "start": "node ./src/server.js",
+    "dev": "node --watch ./src/server.js"
   },
-  "keywords": []
+  "keywords": [],
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
